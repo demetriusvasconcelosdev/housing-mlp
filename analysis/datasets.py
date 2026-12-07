@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from .domain import targets, split_observations
+from .domain import split_observations
 
 
 def demo():
